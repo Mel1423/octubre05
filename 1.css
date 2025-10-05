@@ -1,0 +1,157 @@
+:root {
+  --lila-pastel: #F3E5F5;
+  --lila-claro: #F8F4FC;
+  --lila-acento: #CE93D8;
+  --morado-profundo: #6A1B9A;
+  --texto: #4A148C;
+  --fondo: #FFF8FE;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  background-color: var(--fondo);
+  color: var(--texto);
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: var(--lila-acento);
+  color: white;
+  padding: 30px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+header h1 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+main {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding: 40px;
+  justify-content: center;
+}
+
+.form-section, .list-section {
+  background-color: white;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  width: 420px;
+}
+
+.form-section h2, .list-section h2 {
+  color: var(--morado-profundo);
+  margin-bottom: 15px;
+  font-size: 1.4em;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+  font-weight: 500;
+  color: var(--texto);
+  font-size: 0.95em;
+}
+
+select, input, textarea {
+  width: 100%;
+  margin-top: 8px;
+  padding: 12px;
+  border: 1px solid var(--lila-acento);
+  border-radius: 6px;
+  font-size: 1em;
+  background-color: var(--lila-claro);
+  box-sizing: border-box;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+button {
+  background-color: var(--lila-acento);
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  margin-top: 15px;
+  cursor: pointer;
+  border-radius: 6px;
+  font-size: 1em;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: var(--morado-profundo);
+}
+
+.job-card {
+  background-color: var(--lila-claro);
+  border-left: 5px solid var(--lila-acento);
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.job-card h3 {
+  margin: 0 0 8px;
+  color: var(--morado-profundo);
+}
+
+.job-card p {
+  margin: 0 0 6px;
+}
+
+.job-card small {
+  color: #555;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: var(--lila-pastel);
+  color: var(--texto);
+  font-weight: 500;
+}
+
+.access-section {
+  background-color: white;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  width: 420px;
+  margin: 40px auto;
+  text-align: center;
+}
+
+.access-section input {
+  width: 80%;
+  padding: 10px;
+  margin-top: 10px;
+  border: 1px solid var(--lila-acento);
+  border-radius: 6px;
+  background-color: var(--lila-claro);
+}
+
+.access-section button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  background-color: var(--lila-acento);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+#mensajeAcceso {
+  margin-top: 10px;
+  color: var(--morado-profundo);
+  font-weight: 500;
+}

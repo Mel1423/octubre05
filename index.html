@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CALZADOS ZOE</title>
+  <link rel="stylesheet" href="1.css" />
+</head>
+<body>
+  <header>
+    <h1>CALZADOS ZOE</h1>
+    <p>Moda en tus pasos. Accede según tu rol.</p>
+  </header>
+
+  <main>
+    <section class="access-section">
+      <h2>Acceso</h2>
+      <input type="password" id="clave" placeholder="Ingresa la clave" />
+      <button onclick="verificarAcceso()">Entrar</button>
+      <p id="mensajeAcceso"></p>
+    </section>
+
+    <section class="form-section" style="display:none;">
+      <h2>Publicar necesidad</h2>
+      <form id="jobForm">
+        <label for="titulo">Área de trabajo</label>
+        <select id="titulo" required>
+          <option value="">Selecciona una opción</option>
+          <optgroup label="🛍️ Tienda / Ventas">
+            <option value="Vendedor/a de Calzado">Vendedor/a de Calzado</option>
+            <option value="Asesor/a de Ventas">Asesor/a de Ventas</option>
+          </optgroup>
+          <optgroup label="🏭 Fabricación / Taller">
+            <option value="Operario/a de Calzado">Operario/a de Calzado</option>
+            <option value="Modelista de Calzado">Modelista de Calzado</option>
+          </optgroup>
+          <optgroup label="🛠️ Reparaciones / A medida">
+            <option value="Zapatero/a">Zapatero/a</option>
+          </optgroup>
+        </select>
+
+        <label for="descripcion">Descripción</label>
+        <textarea id="descripcion" placeholder="Descripción detallada" required></textarea>
+
+        <label for="ubicacion">Ubicación</label>
+        <select id="ubicacion">
+          <option value="">Selecciona una ubicación</option>
+          <optgroup label="📍 Lima">
+            <option value="Lima Centro">Lima Centro</option>
+            <option value="San Juan de Lurigancho">San Juan de Lurigancho</option>
+            <option value="Miraflores">Miraflores</option>
+            <option value="Surco">Surco</option>
+          </optgroup>
+          <optgroup label="📍 Junín">
+            <option value="Huancayo">Huancayo</option>
+            <option value="Satipo">Satipo</option>
+            <option value="Mazamari">Mazamari</option>
+            <option value="Pichanaqui">Pichanaqui</option>
+          </optgroup>
+          <optgroup label="🌐 Otras opciones">
+            <option value="Remoto">Remoto</option>
+            <option value="A convenir">A convenir</option>
+          </optgroup>
+        </select>
+
+        <button type="submit">Publicar</button>
+      </form>
+    </section>
+
+    <section class="list-section">
+      <h2>Necesidades publicadas</h2>
+      <div id="jobList"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 CALZADOS ZOE — Calzado femenino con estilo</p>
+  </footer>
+
+  <script src="2.js"></script>
+</body>
+</html>
